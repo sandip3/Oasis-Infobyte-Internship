@@ -1,6 +1,6 @@
 # 🧮 Calculator
 
-A responsive calculator built using **HTML5, CSS3, SCSS, and Vanilla JavaScript** as part of the **Oasis Infobyte Web Development & Designing Internship (Level 2 - Task 1)**.
+A responsive calculator built using **HTML5**, **CSS3**, **SCSS**, and **Vanilla JavaScript** as part of the **Oasis Infobyte Web Development & Designing Internship (Level 2 – Task 1)**.
 
 ---
 
@@ -10,82 +10,72 @@ A responsive calculator built using **HTML5, CSS3, SCSS, and Vanilla JavaScript*
 
 ---
 
-## 🚀 Features
+## 🚀 Live Demo
 
-- ➕ Addition
-- ➖ Subtraction
-- ✖️ Multiplication
-- ➗ Division
-- 🔢 Decimal Number Support
-- ⌫ Backspace/Delete
-- 🧹 Clear Screen
-- ⚠️ Division by Zero Handling
-- 🔄 Continuous Calculations (Operator Chaining)
-- ⌨️ Keyboard Support
-- 📱 Responsive Design
-- 🎨 CSS Grid Layout
-- 🎯 Event Listener Based Interactions
+👉 **[Live Demo](https://sandip3.github.io/Oasis-Infobyte-Internship/Task%201%20-%20Calculator/)**
+
+---
+
+## ✨ Features
+
+* ➕ Addition
+* ➖ Subtraction
+* ✖️ Multiplication
+* ➗ Division
+* 🔢 Decimal Number Support
+* ⌫ Backspace/Delete
+* 🧹 Clear Screen
+* ⚠️ Division by Zero Handling
+* 🔄 Continuous Calculations (Operator Chaining)
+* ⌨️ Keyboard Support
+* 📱 Responsive Design
+* 🎨 CSS Grid Layout
+* 🎯 Event-Driven Interactions
 
 ---
 
 ## 🛠️ Tech Stack
 
-- HTML5
-- CSS3
-- SCSS
-- Vanilla JavaScript
-
----
-
-## 📂 Folder Structure
-
-```text
-├── 📁 Public
-│   └── 🖼️ Calculator.gif
-├── 📁 Task 1 - Calculator
-│   ├── 📝 README.md
-│   ├── 🌐 index.html
-│   ├── 📄 script.js
-│   ├── 🎨 style.css
-│   └── 🎨 style.scss
-└── ⚙️ .gitignore
-```
+* HTML5
+* CSS3
+* SCSS
+* Vanilla JavaScript
 
 ---
 
 ## ⌨️ Keyboard Shortcuts
 
-| Key | Action |
-|------|--------|
-| `0 - 9` | Enter Numbers (0-9) |
-| `+ - * /` | Arithmetic Operators |
-| `.` | Decimal Point |
-| `Enter` or `=` | Calculate Result |
-| `Backspace` | Delete Last Input |
-| `Esc` | Clear Calculator |
+| Key            | Action               |
+| -------------- | -------------------- |
+| `0 - 9`        | Enter Numbers        |
+| `+ - * /`      | Arithmetic Operators |
+| `.`            | Decimal Point        |
+| `Enter` or `=` | Calculate Result     |
+| `Backspace`    | Delete Last Input    |
+| `Esc`          | Clear Calculator     |
 
 ---
 
 ## 📚 Concepts Practiced
 
-- DOM Manipulation
-- Event Listeners
-- Keyboard Events
-- Functions
-- Conditional Logic
-- Switch Statement
-- State Management
-- CSS Grid
-- Responsive Design
+* DOM Manipulation
+* Event Listeners
+* Keyboard Events
+* Functions
+* Conditional Logic
+* Switch Statements
+* State Management
+* CSS Grid
+* Responsive Web Design
 
 ---
 
 ## 🎯 Internship Details
 
-- **Organization:** Oasis Infobyte
-- **Track:** Web Development & Designing
-- **Level:** 2
-- **Task:** Calculator
+* **Organization:** Oasis Infobyte
+* **Track:** Web Development & Designing
+* **Level:** 2
+* **Task:** Calculator
 
 ---
 
@@ -93,7 +83,7 @@ A responsive calculator built using **HTML5, CSS3, SCSS, and Vanilla JavaScript*
 
 **Sandip Mishra**
 
-- GitHub: https://github.com/sandip3
+* GitHub: https://github.com/sandip3
 
 ---
 
