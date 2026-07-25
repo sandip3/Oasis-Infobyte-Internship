@@ -1,6 +1,6 @@
 # 🧮 Calculator
 
-A responsive calculator built using **HTML5**, **CSS3**, **SCSS**, and **Vanilla JavaScript** as part of the **Oasis Infobyte Web Development & Designing Internship (Level 2 – Task 1)**.
+A responsive **Calculator** built using **HTML5, CSS3, SCSS, and Vanilla JavaScript** as part of the **Oasis Infobyte Web Development & Designing Internship (Level 2 - Task 1)**.
 
 ---
 
@@ -12,70 +12,49 @@ A responsive calculator built using **HTML5**, **CSS3**, **SCSS**, and **Vanilla
 
 ## 🚀 Live Demo
 
-👉 **[Live Demo](https://sandip3.github.io/Oasis-Infobyte-Internship/Task%201%20-%20Calculator/)**
+👉 **[View Live Project](https://sandip3.github.io/Oasis-Infobyte-Internship/Task%201%20-%20Calculator/)**
 
 ---
 
 ## ✨ Features
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* 🔢 Decimal Number Support
-* ⌫ Backspace/Delete
-* 🧹 Clear Screen
-* ⚠️ Division by Zero Handling
-* 🔄 Continuous Calculations (Operator Chaining)
-* ⌨️ Keyboard Support
-* 📱 Responsive Design
-* 🎨 CSS Grid Layout
-* 🎯 Event-Driven Interactions
+- ➕ Basic Arithmetic Operations
+- 🔢 Decimal Number Support
+- ⌫ Backspace Function
+- 🧹 Clear Screen
+- ⚠️ Division by Zero Handling
+- ⌨️ Keyboard Support
+- 📱 Responsive Design
 
 ---
 
 ## 🛠️ Tech Stack
 
-* HTML5
-* CSS3
-* SCSS
-* Vanilla JavaScript
-
----
-
-## ⌨️ Keyboard Shortcuts
-
-| Key            | Action               |
-| -------------- | -------------------- |
-| `0 - 9`        | Enter Numbers        |
-| `+ - * /`      | Arithmetic Operators |
-| `.`            | Decimal Point        |
-| `Enter` or `=` | Calculate Result     |
-| `Backspace`    | Delete Last Input    |
-| `Esc`          | Clear Calculator     |
+- HTML5
+- CSS3
+- SCSS
+- Vanilla JavaScript
 
 ---
 
 ## 📚 Concepts Practiced
 
-* DOM Manipulation
-* Event Listeners
-* Keyboard Events
-* Functions
-* Conditional Logic
-* Switch Statements
-* State Management
-* CSS Grid
-* Responsive Web Design
+- DOM Manipulation
+- Event Listeners
+- Keyboard Events
+- Functions
+- Conditional Statements
+- State Management
+- Responsive Design
 
 ---
 
 ## 🎯 Internship Details
 
-* **Organization:** Oasis Infobyte
-* **Track:** Web Development & Designing
-* **Level:** 2
-* **Task:** Calculator
+- **Organization:** Oasis Infobyte
+- **Track:** Web Development & Designing
+- **Level:** 2
+- **Task:** Calculator
 
 ---
 
@@ -83,8 +62,8 @@ A responsive calculator built using **HTML5**, **CSS3**, **SCSS**, and **Vanilla
 
 **Sandip Mishra**
 
-* GitHub: https://github.com/sandip3
+GitHub: https://github.com/sandip3
 
 ---
 
-⭐ If you found this project helpful, consider giving it a **Star** on GitHub.
+⭐ If you found this project helpful, consider giving it a **Star**.
